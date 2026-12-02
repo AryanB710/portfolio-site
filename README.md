@@ -1,8 +1,8 @@
-# Aryan Bose — 3D Interactive Portfolio
+# Aryan Bose — Portfolio
 
 React + TypeScript + Vite + Tailwind CSS v4 + GSAP/ScrollTrigger + Three.js (React Three Fiber + Drei) + Lenis.
 
-This guide assumes you've never set up a project like this before. Follow it top to bottom.
+Follow it top to bottom.
 
 ---
 
@@ -43,7 +43,7 @@ You will mostly only touch **`src/data/`** and **`public/`**.
 
 ---
 
-## Phase 2 — Install and run
+## Phase 2 — Install the code and run
 
 1. Install **Node.js 20 or newer** from https://nodejs.org (choose "LTS"). Check it worked:
    ```bash
